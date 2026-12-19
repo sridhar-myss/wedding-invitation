@@ -1,4 +1,26 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f3e9">
+
+  <title>Wedding Invitation</title>
+  <meta name="description" content="Join us to celebrate our wedding.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Opening Screen -->
+  
 <!-- Royal Door Opening Intro -->
 <section id="intro" class="intro">
 
@@ -68,3 +90,122 @@
     </div>
   </div>
 </section>
+
+
+  <!-- Background Music -->
+  <audio id="weddingMusic" loop>
+    <source src="assets/wedding-music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Music Control -->
+  <button id="musicBtn" class="music-button" aria-label="Toggle music">
+    ♫
+  </button>
+
+  <!-- Main Website -->
+  <main id="mainContent" class="hidden">
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow">The Beginning of Forever</p>
+
+      <h1 class="script-title">
+        Chaithra <span>&</span> Sridhar
+      </h1>
+
+      <p class="subtitle">
+        REQUEST THE PLEASURE OF YOUR COMPANY
+      </p>
+
+      <div class="gold-line"></div>
+
+      <h2>Wedding Celebration</h2>
+
+      <p class="wedding-date">10 • 02 • 2027</p>
+
+      <p class="family-text">
+        With the blessings of our families,
+        we invite you to celebrate our special day.
+      </p>
+    </section>
+
+    <!-- Countdown -->
+    <section class="section countdown-section">
+      <p class="eyebrow">Save The Date</p>
+      <h2>Counting Down to Forever</h2>
+
+      <div id="countdown" class="countdown">
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Minutes</small></div>
+        <div><span id="seconds">00</span><small>Seconds</small></div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="section events">
+      <p class="eyebrow">Celebrate With Us</p>
+      <h2>Wedding Ceremonies</h2>
+
+      <div class="event-grid">
+
+        <article class="event-card">
+          <span class="event-icon">✦</span>
+          <h3>Haldi</h3>
+          <p>DD Month YYYY</p>
+          <p>10:00 AM onwards</p>
+        </article>
+
+        <article class="event-card">
+          <span class="event-icon">✦</span>
+          <h3>Mehendi</h3>
+          <p>DD Month YYYY</p>
+          <p>04:00 PM onwards</p>
+        </article>
+
+        <article class="event-card">
+          <span class="event-icon">✦</span>
+          <h3>Reception</h3>
+          <p>09 02 2027</p>
+          <p>07:00 PM onwards</p>
+        </article>
+
+        <article class="event-card">
+          <span class="event-icon">✦</span>
+          <h3>Wedding</h3>
+          <p>10 02 2027</p>
+          <p>04:00 AM onwards</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Venue -->
+    <section class="section venue">
+      <p class="eyebrow">Join Us At</p>
+      <h2>Wedding Venue</h2>
+
+      <h3>Venue Name</h3>
+      <p>Full venue address, Yelahanka, Karnataka</p>
+
+      <a
+        class="gold-button"
+        href="https://www.google.com/maps/search/?api=1&query=Wedding+Venue"
+        target="_blank"
+        rel="noopener noreferrer">
+        Get Directions
+      </a>
+    </section>
+
+    <!-- Closing -->
+    <footer class="footer">
+      <h2>We Await Your Presence</h2>
+      <p>With Love, Chaithra & Sridhar</p>
+      <p class="footer-small">Made with love for our special day</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
