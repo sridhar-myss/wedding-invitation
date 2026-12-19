@@ -7,19 +7,39 @@ const mainContent = document.getElementById("mainContent");
 const music = document.getElementById("weddingMusic");
 const musicBtn = document.getElementById("musicBtn");
 
-enterBtn.addEventListener("click", async () => {
-  intro.classList.add("hidden");
-  mainContent.classList.remove("hidden");
 
+enterBtn.addEventListener("click", async () => {
+
+  // Prevent multiple clicks
+  enterBtn.disabled = true;
+
+  // Start door opening animation
+  intro.classList.add("opening");
+
+  // Start background music
   try {
     await music.play();
     musicBtn.textContent = "♫";
   } catch (error) {
-    console.log("Music could not autoplay.");
+    console.log("Music playback unavailable.");
   }
 
-  mainContent.scrollIntoView({ behavior: "smooth" });
+  // Reveal invitation after doors open
+  setTimeout(() => {
+
+    intro.classList.add("finished");
+
+    mainContent.classList.remove("hidden");
+
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+
+  }, 1900);
+
 });
+
 
 // Music controls
 musicBtn.addEventListener("click", async () => {
