@@ -281,3 +281,296 @@ body {
     padding: 65px 18px;
   }
 }
+
+
+/* ==================================
+   ROYAL INDIAN DOOR OPENING INTRO
+================================== */
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 15px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at center,
+      #fff9ed 0%,
+      #e8d8b9 75%,
+      #c6a875 100%);
+  overflow: hidden;
+}
+
+.door-entrance {
+  width: min(92vw, 650px);
+  height: min(85vh, 780px);
+  height: min(85svh, 780px);
+  perspective: 1800px;
+  position: relative;
+  padding: 12px;
+  background: linear-gradient(
+    90deg,
+    #8c632c,
+    #d8b979,
+    #f4e2b5,
+    #d8b979,
+    #8c632c
+  );
+  border-radius: 48% 48% 3px 3px / 15% 15% 3px 3px;
+  box-shadow: 0 15px 50px #6c4a283d;
+}
+
+.door-arch {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border: 4px solid #b28b4b;
+  border-radius: 48% 48% 0 0 / 15% 15% 0 0;
+  background:
+    radial-gradient(ellipse, #fffaf0, #e6d4b2);
+  box-shadow: inset 0 0 20px #76552b;
+}
+
+/* Decorative arch ornament */
+
+.arch-decoration {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  color: #f0d18c;
+  font-size: 42px;
+  text-shadow: 0 2px 4px #503819;
+}
+
+/* Individual doors */
+
+.door {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: 3;
+  transform-style: preserve-3d;
+  transition: transform 1.8s cubic-bezier(.65,0,.2,1);
+  background: linear-gradient(
+    135deg,
+    #75421f,
+    #a66d36 35%,
+    #70401f 75%,
+    #4c2919
+  );
+}
+
+.door-left {
+  left: 0;
+  transform-origin: left center;
+  border-right: 2px solid #e0bd77;
+}
+
+.door-right {
+  right: 0;
+  transform-origin: right center;
+  border-left: 2px solid #e0bd77;
+}
+
+.door-panel {
+  position: absolute;
+  inset: 12px;
+  border: 2px solid #d5ac63;
+  box-shadow:
+    inset 0 0 12px #321c0c,
+    0 0 5px #261407;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.door-carving {
+  width: 80%;
+  height: 78%;
+  border: 3px double #d9b56f;
+  border-radius: 48% 48% 8px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  color: #f0d18c;
+  font-size: 26px;
+  text-shadow: 0 2px 4px #241305;
+}
+
+.door-inner-frame {
+  width: 75%;
+  height: 70%;
+  border: 2px solid #d6ae69;
+  border-radius: 50% 50% 5px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  background: linear-gradient(
+    145deg,
+    #85512d,
+    #5c321e
+  );
+  box-shadow: inset 0 0 15px #2e170c;
+}
+
+.door-handle {
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 30% 30%,
+    #fff1b9,
+    #c2933f,
+    #74501d
+  );
+  box-shadow: 0 0 6px #e9c477;
+}
+
+.door-left .door-handle {
+  right: 12px;
+}
+
+.door-right .door-handle {
+  left: 12px;
+}
+
+/* Welcome text */
+
+.door-content {
+  position: absolute;
+  z-index: 6;
+  top: 50%;
+  left: 50%;
+  width: 90%;
+  transform: translate(-50%, -50%);
+  color: #fff5dc;
+  text-align: center;
+  pointer-events: none;
+  text-shadow: 0 2px 6px #301b0d;
+  transition: opacity .5s ease;
+}
+
+.door-eyebrow {
+  font-size: clamp(10px, 2vw, 14px);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.door-content h1 {
+  margin: 15px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(25px, 5vw, 40px);
+  font-weight: 400;
+}
+
+.door-divider {
+  color: #f1ce83;
+  font-size: 24px;
+  margin: 12px;
+}
+
+.door-names {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(35px, 8vw, 60px);
+  color: #ffdfa0;
+}
+
+.door-date {
+  margin: 12px 0 25px;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* Open button */
+
+.door-button {
+  pointer-events: auto;
+  cursor: pointer;
+  padding: 13px 20px;
+  color: #67451d;
+  background: linear-gradient(
+    135deg,
+    #fff0c5,
+    #d9ae63
+  );
+  border: 1px solid #fff0c5;
+  outline: 1px solid #a77a36;
+  outline-offset: 4px;
+  font-family: 'Playfair Display', serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.door-button:hover {
+  background: #fff6df;
+  transform: scale(1.04);
+}
+
+.door-arrow {
+  margin-left: 8px;
+}
+
+/* Door opening animation */
+
+.intro.opening .door-left {
+  transform: rotateY(-115deg);
+}
+
+.intro.opening .door-right {
+  transform: rotateY(115deg);
+}
+
+.intro.opening .door-content {
+  opacity: 0;
+}
+
+.intro.finished {
+  display: none;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .door-entrance {
+    width: 94vw;
+    height: 76svh;
+  }
+
+  .door-panel {
+    inset: 7px;
+  }
+
+  .door-carving {
+    width: 88%;
+  }
+
+  .door-content {
+    width: 95%;
+  }
+
+  .door-button {
+    font-size: 10px;
+    padding: 11px 13px;
+  }
+}
+
+/* Respect reduced motion settings */
+
+@media (prefers-reduced-motion: reduce) {
+  .door {
+    transition-duration: .1s;
+  }
+}
+
